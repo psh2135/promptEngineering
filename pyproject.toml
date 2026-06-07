@@ -1,0 +1,15 @@
+[project]
+name = "prompt-cli-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "google-genai>=2.8.0",
+    "gradio>=6.16.0",
+    "groq>=1.4.0",
+    "huggingface-hub>=1.18.0",
+    "openai>=2.41.0",
+    "pip-system-certs>=5.3",
+    "python-dotenv>=1.2.2",
+]

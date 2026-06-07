@@ -2,10 +2,15 @@ import pip_system_certs
 import os
 import gradio as gr
 from huggingface_hub import InferenceClient
+from dotenv import load_dotenv
+
+load_dotenv()
+
+hf_token = os.getenv("HF_TOKEN")
 
 client = InferenceClient(
     model="meta-llama/Meta-Llama-3-8B-Instruct",
-    token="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"
+    token=hf_token
 )
 
 def translate_to_cli(user_instruction):
